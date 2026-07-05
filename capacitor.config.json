@@ -1,0 +1,8 @@
+{
+  "appId": "com.marche237.app",
+  "appName": "Marché 237",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
